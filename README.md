@@ -1,0 +1,1 @@
+[![Minha Primeira Linha de Montagem](https://github.com/CarlosSantos092/Linha-de-montagem/actions/workflows/linha-de-montagem.yml/badge.svg)](https://github.com/CarlosSantos092/Linha-de-montagem/actions/workflows/linha-de-montagem.yml)5
